@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AQUA PURE - Premium Water</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#f4f9fc;
+}
+
+/* Header */
+header{
+    background:white;
+    padding:20px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#0a7cc2;
+    letter-spacing:2px;
+}
+
+/* Hamburger */
+.menu-icon{
+    font-size:30px;
+    cursor:pointer;
+    color:#0a7cc2;
+    margin-left: auto;
+}
+
+/* Sidebar */
+.sidebar{
+    height:100%;
+    width:0;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#0a7cc2;
+    overflow-x:hidden;
+    transition:0.4s;
+    padding-top:60px;
+}
+
+.sidebar a{
+    padding:15px 30px;
+    text-decoration:none;
+    font-size:18px;
+    color:white;
+    display:block;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#065a8a;
+}
+
+.close-btn{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:30px;
+    cursor:pointer;
+    color:white;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to right,#0a7cc2,#5ec6ff);
+    color:white;
+    padding:20px;
+}
+
+.hero-content img{
+    width:250px;
+    margin-top:20px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div id="mySidebar" class="sidebar">
+    <span class="close-btn" onclick="closeMenu()">×</span>
+    <a href="#">Home</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html">Product</a>
+	<a href="blog.html">Blog</a>
+	<a href="website-marketing.html">Website marketing</a>
+    <a href="Email-marketing.html">Email-marketing</a>
+    <a href="Keyword.html">Keyword</a>
+    <a href="ppc.html">PPC</a>
+    <a href="Affiliate.html">Affiliate Marketing</a>
+    <a href="Influencer Marketing.html">Influencer Marketing</a>
+    <a href="Influencer Marketing.html">SEO</a>
+    <a href="video-marketing.html">video-marketing</a>
+    
+
+</div>
+
+<!-- Header -->
+<header>
+    <div class="logo">O'cean</div>
+    <div class="menu-icon" onclick="openMenu()">☰</div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Elevate Every Sip</h1>
+        <p>Premium Natural Fruit Water</p>
+
+    </div>
+</section>
+
+<script>
+function openMenu(){
+    document.getElementById("mySidebar").style.width = "250px";
+}
+
+function closeMenu(){
+    document.getElementById("mySidebar").style.width = "0";
+}
+</script>
+<script src='https://cdn.jotfor.ms/agent/embedjs/019d2af37c9870f5bf59832b329d2839fbaf/embed.js'>
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>O'cean Products</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f2f8ff;
+}
+
+/* Header */
+header{
+    background:#0077b6;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* Section */
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#023e8a;
+    margin-bottom:30px;
+}
+
+/* Grid */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Card */
+.card{
+    background:white;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Image */
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+/* Content */
+.card-body{
+    padding:15px;
+}
+
+.card-body h3{
+    color:#0077b6;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:18px;
+    color:#000;
+    margin-bottom:10px;
+}
+
+.card-body p{
+    font-size:14px;
+    color:#555;
+    margin-bottom:15px;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#0077b6;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#023e8a;
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">O'cean 💧</div>
+	<a href="index.html" style="color:white;">Home</a>&nbsp &nbsp
+    <a href="contact.html">Contact</a>&nbsp &nbsp
+    <a href="contact.html">Product</a>&nbsp &nbsp
+	<a href="blog.html">Blog</a>&nbsp &nbsp
+	<a href="website-marketing.html">Website marketing</a>&nbsp &nbsp
+    <a href="Email-marketing.html">Email-marketing</a>&nbsp &nbsp
+    <a href="Keyword.html">Keyword</a>&nbsp &nbsp
+    <a href="ppc.html">PPC</a>&nbsp &nbsp
+    <a href="Affiliate.html">Affiliate Marketing</a>&nbsp &nbsp
+    <a href="Influencer Marketing.html">Influencer Marketing</a>&nbsp &nbsp
+    <a href="Influencer Marketing.html">SEO</a>&nbsp &nbsp
+    <a href="video-marketing.html">video-marketing</a>&nbsp &nbsp
+</header>
+
+<div class="container">
+
+<h1>Our Water Products</h1>
+
+<div class="products">
+
+
+
+<div class="card">
+    <img src="orange.jpg">
+    <div class="card-body">
+        <h3>500ml Bottle</h3>
+        <div class="price">₹10</div>
+        <p>Fresh and pure drinking water perfect for daily hydration.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="guava.jpg">
+    <div class="card-body">
+        <h3>500ml Bottle</h3>
+        <div class="price">₹10</div>
+        <p>Fresh and pure drinking water perfect for daily hydration.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="apple.jpg">
+    <div class="card-body">
+        <h3>500ml Bottle</h3>
+        <div class="price">₹10</div>
+        <p>Fresh and pure drinking water perfect for daily hydration.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="strawberry.jpg">
+    <div class="card-body">
+        <h3>500ml Bottle</h3>
+        <div class="price">₹10</div>
+        <p>Fresh and pure drinking water perfect for daily hydration.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="lichi.jpg">
+    <div class="card-body">
+        <h3>500ml Bottle</h3>
+        <div class="price">₹10</div>
+        <p>Fresh and pure drinking water perfect for daily hydration.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Product 2 -->
+<div class="card">
+    <img src="1L.jpg">
+    <div class="card-body">
+        <h3>1L Bottle</h3>
+        <div class="price">₹20</div>
+        <p>Best for travel and outdoor use with long-lasting freshness.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Product 3 -->
+<div class="card">
+    <img src="apple.jpg">
+    <div class="card-body">
+        <h3>2L Bottle</h3>
+        <div class="price">₹35</div>
+        <p>Ideal for family use with premium quality water.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Product 4 -->
+<div class="card">
+    <img src="strawberry.jpg">
+    <div class="card-body">
+        <h3>20L Jar</h3>
+        <div class="price">₹80</div>
+        <p>Perfect for home and office water needs.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Product 5 -->
+<div class="card">
+    <img src="PB.jpg">
+    <div class="card-body">
+        <h3>Premium Glass Bottle</h3>
+        <div class="price">₹50</div>
+        <p>Luxury packaging for premium lifestyle users.</p>
+        <a href="#" class="btn">Buy Now</a>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 O'cean | Product Page
+</footer>
+
+</body>
+</html>
